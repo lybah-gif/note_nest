@@ -2,7 +2,6 @@
 
 A beautiful, cross-platform note-taking application built with Flutter and Firebase. Organize your thoughts, sync across devices, and never forget an idea again!
 
-![NoteNest Banner](https://via.placeholder.com/800x300/4F46E5/FFFFFF?text=NoteNest+-+Your+Digital+Notebook)
 
 ## ✨ Features
 
